@@ -1,0 +1,9 @@
+# ads.txt — Google AdSense 승인 후 아래 주석을 해제하고 게시자 ID를 실제 값으로 바꾸세요.
+#
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+#
+# 1) AdSense 승인 후 [계정 > 사이트] 에서 발급된 pub-XXXXXXXXXXXXXXXX 를 사용합니다.
+# 2) 사이트를 서브디렉토리(/detective-3min/)에 배포하는 경우, ads.txt는
+#    도메인 루트(https://도메인/ads.txt)에서 접근 가능해야 인식됩니다.
+#    루트에 둘 수 없다면 https://support.google.com/adsense 에서 안내하는
+#    'ads.txt 관리' 방법을 따르세요.

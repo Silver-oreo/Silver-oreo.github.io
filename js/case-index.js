@@ -1,0 +1,39 @@
+/* 사건 목록 메타데이터 — 허브 카드와 '다음 사건' 링크가 함께 사용합니다. */
+window.CASE_INDEX = {
+  ep01: {
+    no: "01", noLabel: "EP.01", title: "사라진 법인카드",
+    href: "cases/ep01.html", accent: "#f0b429", diff: "쉬움", stars: 1,
+    place: "본사 12층 재무팀",
+    summary: "회식이 끝난 사무실, 팀장의 서랍에서 법인카드가 사라졌다. 남은 사람은 셋, 출입 기록은 없다.",
+    tags: ["횡령", "알리바이"]
+  },
+  ep02: {
+    no: "02", noLabel: "EP.02", title: "새벽 2시, 편의점 금고",
+    href: "cases/ep02.html", accent: "#3ecf8e", diff: "보통", stars: 2,
+    place: "24시 편의점 '별밤' 2호점",
+    summary: "마감한 금고에서 120만 원이 사라졌다. 비밀번호를 아는 사람은 둘, 알리바이는 셋 다 완벽하다.",
+    tags: ["절도", "기록 대조"]
+  },
+  ep03: {
+    no: "03", noLabel: "EP.03", title: "동창회, 세 번째 와인잔",
+    href: "cases/ep03.html", accent: "#e6435a", diff: "어려움", stars: 3,
+    place: "호텔 레스토랑 '메종도원' VIP룸",
+    summary: "건배 10분 뒤 총무가 쓰러졌다. 잔에는 수면제, 가방에는 5천만 원이 없었다.",
+    tags: ["독물", "시야"]
+  },
+  ep04: {
+    no: "04", noLabel: "EP.04", title: "12층, 엘리베이터가 멈춘 10분",
+    href: "cases/ep04.html", accent: "#63a4ff", diff: "보통", stars: 2,
+    place: "해온마을 1단지 1203호",
+    summary: "엘리베이터 기록이 10분간 비었다. 그 10분, 1203호 금고도 비었다.",
+    tags: ["침입", "동선"]
+  },
+  ep05: {
+    no: "05", noLabel: "EP.05", title: "발표 전날, 시제품이 사라졌다",
+    href: "cases/ep05.html", accent: "#a98bff", diff: "어려움", stars: 3,
+    place: "스타트업 '루멘랩' 3층",
+    summary: "내일 발표. 오늘 밤, 잠긴 서랍에서 시제품 USB가 사라졌다.",
+    tags: ["산업스파이", "로그"]
+  }
+};
+window.CASE_ORDER = ["ep01", "ep02", "ep03", "ep04", "ep05"];

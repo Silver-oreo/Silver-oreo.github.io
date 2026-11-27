@@ -1,0 +1,12 @@
+# 3분 컷 심문실 — robots.txt
+
+User-agent: *
+Allow: /
+Disallow: /tool-results/
+Disallow: /*.json$
+
+# Google AdSense 크롤러 (광고 심사용)
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://silver-oreo.github.io/sitemap.xml
