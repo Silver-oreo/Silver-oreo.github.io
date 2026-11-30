@@ -383,7 +383,9 @@
         "</b><span>다음 사건 · 3분 · 심문 기회 5회</span></div>" +
         '<a href="' + EP.next + '.html">다음 사건 →</a></div>';
     } else {
-      nextHtml = '<div class="next"><div class="tx"><b>시리즈 완결 — 다섯 사건을 모두 지나왔습니다</b>' +
+      var KO_NUM = ["", "한", "두", "세", "네", "다섯", "여섯", "일곱", "여덟", "아홉", "열"];
+      var total = (window.CASE_ORDER && window.CASE_ORDER.length) || 6;
+      nextHtml = '<div class="next"><div class="tx"><b>시리즈 완결 — ' + (KO_NUM[total] || total) + ' 사건을 모두 지나왔습니다</b>' +
         "<span>사건 파일로 돌아가 기록을 확인하세요</span></div>" +
         '<a href="../index.html">사건 파일 →</a></div>';
     }

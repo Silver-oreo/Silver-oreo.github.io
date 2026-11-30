@@ -34,6 +34,13 @@ window.CASE_INDEX = {
     place: "스타트업 '루멘랩' 3층",
     summary: "내일 발표. 오늘 밤, 잠긴 서랍에서 시제품 USB가 사라졌다.",
     tags: ["산업스파이", "로그"]
+  },
+  ep06: {
+    no: "06", noLabel: "EP.06", title: "경매 전야, 그림이 바뀌었다",
+    href: "cases/ep06.html", accent: "#d98c5f", diff: "어려움", stars: 3,
+    place: "평창동 갤러리 '하월'",
+    summary: "경매 50분 전, 12억 출품작의 액자 안은 위작이었다. 어젯밤 폭우 속 수장고 문이 17분 열려 있었다.",
+    tags: ["위작", "알리바이"]
   }
 };
-window.CASE_ORDER = ["ep01", "ep02", "ep03", "ep04", "ep05"];
+window.CASE_ORDER = ["ep01", "ep02", "ep03", "ep04", "ep05", "ep06"];
