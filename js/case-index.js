@@ -41,6 +41,13 @@ window.CASE_INDEX = {
     place: "평창동 갤러리 '하월'",
     summary: "경매 50분 전, 12억 출품작의 액자 안은 위작이었다. 어젯밤 폭우 속 수장고 문이 17분 열려 있었다.",
     tags: ["위작", "알리바이"]
+  },
+  ep07: {
+    no: "07", noLabel: "EP.07", title: "송년회 발렛, 차가 41킬로미터를 달렸다",
+    href: "cases/ep07.html", accent: "#5fb8b0", diff: "어려움", stars: 3,
+    place: "역삼동 한정식 '소담채'",
+    summary: "송년회 밤, 맡겨둔 차가 41.2km를 달렸다. 트렁크의 1,450만원 가방은 사라졌고, 세 명의 발렛은 모두 차를 몰지 않았다고 말한다.",
+    tags: ["발렛", "차량 기록"]
   }
 };
-window.CASE_ORDER = ["ep01", "ep02", "ep03", "ep04", "ep05", "ep06"];
+window.CASE_ORDER = ["ep01", "ep02", "ep03", "ep04", "ep05", "ep06", "ep07"];

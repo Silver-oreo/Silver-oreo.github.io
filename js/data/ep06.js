@@ -126,5 +126,5 @@ window.EPISODE = {
     ]
   },
 
-  next: null
+  next: "ep07"
 };
