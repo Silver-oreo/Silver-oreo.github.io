@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05080c">
+<title>EP.08 새벽 2시 41분, 백신이 8도를 넘은 11분 — 3분 컷 심문실</title>
+<meta name="description" content="연말 접종 시즌, 냉장고에서 백신 4박스가 사라졌다. 8도를 넘은 11분, 세 명의 약국 사람들, 세 장의 단서, 3분 추리 게임.">
+<link rel="canonical" href="https://silver-oreo.github.io/cases/ep08.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="3분 컷 심문실">
+<meta property="og:title" content="EP.08 새벽 2시 41분, 백신이 8도를 넘은 11분 — 3분 컷 심문실">
+<meta property="og:description" content="연말 접종 시즌, 냉장고에서 백신 4박스가 사라졌다. 8도를 넘은 11분, 세 명의 약국 사람들, 세 장의 단서, 3분 추리 게임.">
+<meta property="og:url" content="https://silver-oreo.github.io/cases/ep08.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/game.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3SH2D4PTLQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3SH2D4PTLQ');
+</script>
+</head>
+<body class="page-game">
+
+<div class="app">
+  <header class="app-head">
+    <div class="case-top">
+      <a class="gback" href="../index.html">← 사건 파일</a>
+      <span class="live"></span> CASE FILE · 3분 컷 심문실
+      <span class="spacer" id="caseState">STANDBY</span>
+    </div>
+    <h1 id="caseTitle"></h1>
+    <div class="hud">
+      <div class="hud-box">
+        <span class="hud-lbl">남은 시간</span>
+        <span class="timer" id="timer">03:00</span>
+      </div>
+      <div class="hud-box">
+        <span class="hud-lbl">남은 심문 기회 <b id="chanceNum">5회</b></span>
+        <div class="pips" id="pips"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="view on" id="viewBrief"><div id="brief"></div></section>
+
+    <section class="view" id="viewInterro">
+      <div class="tabs" id="tabs"></div>
+      <div class="card">
+        <div class="portrait" id="portrait"></div>
+        <div class="stmt">
+          <div class="stmt-lbl"><span id="stmtLbl">초기 진술</span><button id="resetStmt" type="button">처음 진술 보기</button></div>
+          <p id="stmt"></p>
+        </div>
+      </div>
+      <div class="sec-title">증거 카드 · 하나를 골라 들이대기</div>
+      <div class="clues" id="clues"></div>
+      <div class="press-wrap">
+        <button class="btn primary" id="press" type="button">단서를 선택하세요</button>
+      </div>
+      <div class="log" id="log"></div>
+      <div class="accuse-wrap">
+        <button class="btn ghost" id="accuseBtn" type="button">🔎 범인 지목하기</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="app-ad">
+    <span class="tag2">AD</span>
+    <div><b>Google AdSense 슬롯 (320×50)</b>사건과 사건 사이에 노출되는 하단 광고 지면</div>
+  </div>
+</div>
+
+<section class="case-essay">
+  <div class="wrap" id="essay"></div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand"><span class="mark">🕵️</span><div><b>3분 컷 심문실</b><span>DETECTIVE IN 3 MIN</span></div></div>
+        <p>세 명의 용의자, 세 장의 단서, 제한 시간 3분. 설치도 로그인도 없는 브라우저 추리 게임.</p>
+      </div>
+      <div class="foot-col">
+        <b>PLAY</b>
+        <a href="../index.html">사건 파일</a>
+        <a href="../guide.html">플레이 방법</a>
+        <a href="../guide.html#archive">해설 아카이브</a>
+      </div>
+      <div class="foot-col">
+        <b>ABOUT</b>
+        <a href="../about.html">사이트 소개</a>
+        <a href="../privacy.html">개인정보처리방침</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 3분 컷 심문실. 모든 사건과 인물은 창작물입니다.</span>
+      <span class="sp">EP.08 · 새벽 2시 41분, 백신이 8도를 넘은 11분</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<div class="sheet" id="accSheet">
+  <div class="panel">
+    <h3>범인을 지목하세요</h3>
+    <div class="hint">심문에서 확보한 증거만 제시할 수 있습니다. 틀리면 되돌릴 수 없습니다.</div>
+    <div class="sec-title" style="margin-top:0">용의자</div>
+    <div id="culpritOpts"></div>
+    <div class="sec-title">결정적 증거</div>
+    <div id="evidenceOpts"></div>
+    <div class="sheet-actions">
+      <button class="btn ghost sm" id="accCancel" type="button">돌아가기</button>
+      <button class="btn primary sm" id="accConfirm" type="button">지목 확정</button>
+    </div>
+  </div>
+</div>
+
+<div class="sheet" id="endSheet">
+  <div class="panel" id="endPanel"></div>
+</div>
+
+<noscript>
+  <div style="position:fixed;inset:0;z-index:999;background:#05080c;color:#e6edf6;display:grid;place-items:center;padding:24px;text-align:center">
+    이 게임은 JavaScript로 동작합니다. 브라우저에서 스크립트를 허용해 주세요.
+  </div>
+</noscript>
+
+<script src="../js/case-index.js"></script>
+<script src="../js/portraits.js"></script>
+<script src="../js/data/ep08.js"></script>
+<script src="../js/engine.js"></script>
+</body>
+</html>
